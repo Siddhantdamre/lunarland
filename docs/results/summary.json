@@ -1,0 +1,173 @@
+{
+  "seeds": 10,
+  "solvedSeeds": 10,
+  "solvedAt": {
+    "median": 684.5,
+    "min": 560,
+    "max": 853
+  },
+  "evalEpisodesPerSeed": 100,
+  "evalMeanAcrossSeeds": {
+    "mean": 195.54,
+    "ci95": [
+      179.15,
+      208.6
+    ],
+    "min": 138.16,
+    "max": 218.41
+  },
+  "seedsWithEvalMeanGe200": 6,
+  "trainMinusEvalGap": {
+    "mean": 5.24,
+    "ci95": [
+      -7.86,
+      21.79
+    ]
+  },
+  "pooledEval": {
+    "episodes": 1000,
+    "iqm": 218.13,
+    "shareGe200": 0.65,
+    "outcomes": {
+      "landed": 832,
+      "crashed": 41,
+      "timeout": 127
+    }
+  },
+  "perSeed": [
+    {
+      "seed": 0,
+      "solvedAt": 679,
+      "trainAvgAtStop": 201.74,
+      "evalMean": 138.16,
+      "evalShareGe200": 0.49,
+      "outcomes": {
+        "landed": 65,
+        "crashed": 1,
+        "timeout": 34
+      },
+      "gap": 63.58
+    },
+    {
+      "seed": 1,
+      "solvedAt": 715,
+      "trainAvgAtStop": 200.64,
+      "evalMean": 211.91,
+      "evalShareGe200": 0.65,
+      "outcomes": {
+        "landed": 85,
+        "crashed": 2,
+        "timeout": 13
+      },
+      "gap": -11.27
+    },
+    {
+      "seed": 2,
+      "solvedAt": 733,
+      "trainAvgAtStop": 200.03,
+      "evalMean": 167.53,
+      "evalShareGe200": 0.46,
+      "outcomes": {
+        "landed": 77,
+        "crashed": 19,
+        "timeout": 4
+      },
+      "gap": 32.5
+    },
+    {
+      "seed": 3,
+      "solvedAt": 669,
+      "trainAvgAtStop": 201.49,
+      "evalMean": 194.32,
+      "evalShareGe200": 0.66,
+      "outcomes": {
+        "landed": 86,
+        "crashed": 6,
+        "timeout": 8
+      },
+      "gap": 7.17
+    },
+    {
+      "seed": 4,
+      "solvedAt": 560,
+      "trainAvgAtStop": 200.76,
+      "evalMean": 201.3,
+      "evalShareGe200": 0.58,
+      "outcomes": {
+        "landed": 91,
+        "crashed": 0,
+        "timeout": 9
+      },
+      "gap": -0.54
+    },
+    {
+      "seed": 5,
+      "solvedAt": 686,
+      "trainAvgAtStop": 200.26,
+      "evalMean": 214.86,
+      "evalShareGe200": 0.77,
+      "outcomes": {
+        "landed": 85,
+        "crashed": 2,
+        "timeout": 13
+      },
+      "gap": -14.6
+    },
+    {
+      "seed": 6,
+      "solvedAt": 675,
+      "trainAvgAtStop": 200.47,
+      "evalMean": 189.11,
+      "evalShareGe200": 0.67,
+      "outcomes": {
+        "landed": 77,
+        "crashed": 10,
+        "timeout": 13
+      },
+      "gap": 11.36
+    },
+    {
+      "seed": 7,
+      "solvedAt": 798,
+      "trainAvgAtStop": 202.18,
+      "evalMean": 214.54,
+      "evalShareGe200": 0.75,
+      "outcomes": {
+        "landed": 87,
+        "crashed": 0,
+        "timeout": 13
+      },
+      "gap": -12.36
+    },
+    {
+      "seed": 8,
+      "solvedAt": 683,
+      "trainAvgAtStop": 200.17,
+      "evalMean": 205.28,
+      "evalShareGe200": 0.73,
+      "outcomes": {
+        "landed": 89,
+        "crashed": 1,
+        "timeout": 10
+      },
+      "gap": -5.11
+    },
+    {
+      "seed": 9,
+      "solvedAt": 853,
+      "trainAvgAtStop": 200.08,
+      "evalMean": 218.41,
+      "evalShareGe200": 0.74,
+      "outcomes": {
+        "landed": 90,
+        "crashed": 0,
+        "timeout": 10
+      },
+      "gap": -18.33
+    }
+  ],
+  "versions": {
+    "gymnasium": "1.4.0",
+    "torch": "2.15.0"
+  }
+}

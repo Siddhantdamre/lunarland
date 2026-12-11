@@ -1,0 +1,14 @@
+{
+  "name": "lunarland",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DQN on LunarLander-v3, re-run on 10 seeds with a held-out greedy evaluation; static demo with a flight recorder.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "summarize": "node summarize.mjs",
+    "demo": "node serve.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
