@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm test
+      - name: Summary reproduces from the committed per-seed results
+        run: node summarize.mjs && git diff --exit-code docs/results/summary.json
+  python-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install gymnasium==1.4.0 box2d==2.3.10 numpy torch==2.15.0 --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Train 3 episodes and evaluate 2 (smoke test, not a result)
+        run: python dqn_lunar.py --seed 0 --max-episodes 3 --eval-episodes 2 --out /tmp/smoke.json && python -c "import json; d=json.load(open('/tmp/smoke.json')); assert len(d['train_scores'])==3 and d['eval']['episodes']==2"
